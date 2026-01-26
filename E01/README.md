@@ -23,8 +23,6 @@ node hello.js
 
 ![Task1](screenshots/Task1.png)  
 
-**Self-assessment Task1 2/2 points**  
-
 
 ## Task 2 – Exploring the Node.js environment
 
@@ -45,7 +43,6 @@ node environment.js
 
 ![Task2](screenshots/Task2.png)  
 
-**Self-assessment Task2 3/3 points**   
 
 ## Task 3 – Working with built-in modules 
 
@@ -67,7 +64,6 @@ npm start
 
 ![Task3](screenshots/Task3.png)   
 
-**Self-assessment Task3 4/4 points**  
 
 ## Task 4 – File system operations  
 
@@ -87,8 +83,6 @@ npm run dev
 ```  
 
 ![Task4](screenshots/Task4.png)    
-
-**Self-assessment Task4 3/3 points**
 
 
 ## Task 5 – First JSON API with modules  
@@ -117,9 +111,6 @@ API endpoints and landing page
 
 ![Task5](screenshots/Task5_local_host_system_info_time.png)    
 
-**Self-assessment Task5 5/5 points**  
-
-**Self-assessment Exercise Set 1 17/17 points**  
 
 ## Conclusion
 
