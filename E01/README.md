@@ -1,33 +1,116 @@
-# Exercise set 01
+# Exercise set 01 – Node.js Fundamentals
 
-Example documentation file for the exercise set 01. This file should be updated with the completion of each task in the set and the link for this documentation should be submitted to Moodle.
+This repository contains the solutions for **Exercise Set 01**, focusing on Node.js fundamentals, built-in modules, file system operations, and creating a simple HTTP API server using ES modules.
 
-**Use image links to include screenshots of your solutions.**
+All tasks were implemented using **Node.js (ES modules)** and tested locally. Screenshots are provided as evidence of successful execution.
 
-**The completion of each task (e.g. a request/response from an API client, console messages, screens from database admin software) should be made visible using screeshots.** 
+---  
 
-## Task 1
+## Task 1 – Environment setup and first steps  
 
-Add documentation for the completion of Task 1 here.
+**Description:**  
+Node.js LTS was installed and verified using the terminal. A simple JavaScript file was created and executed to confirm that Node.js works correctly.  
 
-Add images to the [`screenshots` folder](screenshots) for each exercise set and link them in this markdown file. Use the following markdown syntax to include images in this document:
+**Steps completed:**
+- Installed Node.js LTS
+- Verified installation using `node -v` and `npm -v`
+- Created and executed `hello.js`
 
-```markdown
-![Example screenshot](screenshots/Postman_access_granted.png)
-```
+**Command used:**
+```bash
+node hello.js
+```   
 
-The markdown above will include the image `Postman_access_granted.png` from the `screenshots` folder:
+![Task1](screenshots/Task1.png)  
 
-![Example screenshot](screenshots/Postman_access_granted.png)
+## Task 2 – Exploring the Node.js environment
 
-## Task 2
+**Description:**
+The Node.js `process` object was used to display information about the runtime environment.   
 
-Add documentation for the completion of Task 2 here.
+**Information displayed:**
+- Node.js version 
+- Current working directory
+- Operating system platform
+- Process ID
+- Environment variables (`PATH`, `HOME`)  
 
-You can also use code blocks to include code snippets in the documentation:
+**Command used:**
+```bash
+node environment.js
+```   
 
-```javascript
-console.log('Hello, world!');
-```
+![Task2](screenshots/Task2.png)  
 
-## and so on...
+## Task 3 – Working with built-in modules 
+
+**Description:** 
+The built-in os module was used to collect system information. ES modules were enabled using package.json.  
+
+**Information retrieved:** 
+
+- System uptime (seconds)
+- Total memory (MB)
+- Platform
+- CPU architecture
+- Number of CPU cores  
+
+**Command used:**  
+```bash
+npm start
+```  
+
+![Task3](screenshots/Task3.png)  
+
+## Task 4 – File system operations  
+
+**Description:**  
+The fs/promises module was used to perform asynchronous file operations.
+
+**Operations performed:**  
+
+- Created a file called output.txt
+- Wrote name, date, and time to the file
+- Read the file contents and printed them to the console
+- Error handling implemented using try/catch  
+
+**Command used:**   
+```bash
+npm start
+```  
+
+![Task4](screenshots/Task4.png)  
+
+
+## Task 5 – First JSON API with modules  
+
+**Description:**  
+A simple HTTP server was created using Node.js built-in http module. System-related logic was separated into a reusable module.  
+
+**Implemented routes:**  
+
+- `/api/system` – returns system information as JSON
+- `/api/time` – returns current time (ISO and Unix timestamp)
+- landing page with links to API endpoints  
+
+**Server start command:**  
+```bash
+npm start
+```  
+
+**Screenshots:**  
+
+Server running in terminal
+
+![Task5](screenshots/Task5_1.png)  
+
+API endpoints and landing page    
+
+![Task5](screenshots/Task5_local_host_system_info_time.png)   
+
+## Conclusion
+
+This exercise set provided a practical introduction to Node.js fundamentals.  
+All tasks were completed successfully using ES modules and built-in Node.js libraries.  
+
+Through these exercises, basic skills such as working with the Node.js runtime environment, using system and file system modules, and creating a simple HTTP API server were practiced. The tasks helped build a solid foundation for backend development with Node.js.  
