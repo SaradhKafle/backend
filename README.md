@@ -18,15 +18,15 @@ Total 17/17
 
 ### [Exercise set 2](E02/README.md)
 
-- [ ] Task 1: 0/2 points - Comments
-- [ ] Task 2: 0/4 points - Comments
-- [ ] Task 3: 0/3 points - Comments
-- [ ] Task 4: 0/6 points - Comments
-- [ ] Task 5: 0/4 points - Comments
-- [ ] Task 6: 0/3 points - Comments
-- [ ] Task 7: 0/2 points - Comments
+- [ ] Task 1: 2/2 points - Completed
+- [ ] Task 2: 4/4 points - Took time 
+- [ ] Task 3: 3/3 points - Little bit help from friend
+- [ ] Task 4: 6/6 points - Did. Excited to Build Album
+- [ ] Task 5: 4/4 points - Funny!! I make mistake on "albums" spelling and wonder for hours why it is not working!!
+- [ ] Task 6: 3/3 points - Ohh the Middleware !!! Completed
+- [ ] Task 7: 2/2 points - It was like building a web page
 
-Total 0/24
+Total 24/24
 
 ------------------
 

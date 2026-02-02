@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Album Collection</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        .album { border: 1px solid #ccc; padding: 10px; margin: 5px 0; border-radius: 5px; }
+        .album button { margin-left: 10px; }
+        form input { margin: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Album Collection</h1>
+
+    <div id="albums"></div>
+
+    <h2>Add New Album</h2>
+    <form id="albumForm">
+        <input type="text" name="title" placeholder="Title" required>
+        <input type="text" name="artist" placeholder="Artist" required>
+        <input type="number" name="year" placeholder="Year" required>
+        <input type="text" name="genre" placeholder="Genre" required>
+        <button type="submit">Add Album</button>
+    </form>
+
+    <script>
+        const API_BASE = '/albums'
+
+        // Load and display
+        async function loadAlbums() {
+            try {
+                const res = await fetch(API_BASE)
+                const albums = await res.json()
+                const container = document.getElementById('albums')
+
+                if (!albums.length) {
+                    container.innerHTML = '<p>No albums available.</p>'
+                    return
+                }
+
+                container.innerHTML = albums.map(a => `
+                    <div class="album">
+                        <strong>${a.title}</strong> by ${a.artist} (${a.year}) [${a.genre}]
+                        <button onclick="deleteAlbum(${a.id})">Delete</button>
+                    </div>
+                `).join('')
+            } catch (error) {
+                console.error('Error loading albums:', error)
+            }
+        }
+
+        // Add new album
+        async function addAlbum(event) {
+            event.preventDefault()
+            const form = event.target
+            const data = {
+                title: form.title.value,
+                artist: form.artist.value,
+                year: Number(form.year.value),
+                genre: form.genre.value
+            }
+
+            try {
+                const res = await fetch(API_BASE, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                })
+
+                if (res.ok) {
+                    loadAlbums() // refresh
+                    form.reset()
+                } else {
+                    alert('Failed to add album')
+                }
+            } catch (error) {
+                console.error('Error adding album:', error)
+            }
+        }
+
+        // Delete album
+        async function deleteAlbum(id) {
+            try {
+                const res = await fetch(`${API_BASE}/${id}?debug=true`, { method: 'DELETE' })
+                if (res.ok) {
+                    loadAlbums()
+                } else {
+                    alert('Failed to delete album. Debug mode required!')
+                }
+            } catch (error) {
+                console.error('Error deleting album:', error)
+            }
+        }
+
+        // Form submit event
+        document.getElementById('albumForm').addEventListener('submit', addAlbum)
+
+        // Initial load
+        loadAlbums()
+    </script>
+</body>
+</html>
