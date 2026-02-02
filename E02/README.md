@@ -157,23 +157,6 @@ npm run dev
 ```  
 ![Task7](screenshots/Task7.png)
 
-## Project Structure
-
-Task456/
-│ app.js
-│ package.json
-│ package-lock.json
-├─ controllers/
-│ └─ albums.js
-├─ routes/
-│ └─ albums.js
-├─ middlewares/
-│ └─ debug.js
-├─ data/
-│ └─ albums.json
-└─ public/
-└─ index.html
-
 
 **Open in browser:**
 
