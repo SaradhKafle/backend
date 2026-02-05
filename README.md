@@ -18,13 +18,13 @@ Total 17/17
 
 ### [Exercise set 2](E02/README.md)
 
-- [ ] Task 1: 2/2 points - Completed
-- [ ] Task 2: 4/4 points - Took time 
-- [ ] Task 3: 3/3 points - Little bit help from friend
-- [ ] Task 4: 6/6 points - Did. Excited to Build Album
-- [ ] Task 5: 4/4 points - Funny!! I make mistake on "albums" spelling and wonder for hours why it is not working!!
-- [ ] Task 6: 3/3 points - Ohh the Middleware !!! Completed
-- [ ] Task 7: 2/2 points - It was like building a web page
+- [x] Task 1: 2/2 points - Completed
+- [x] Task 2: 4/4 points - Took time 
+- [x] Task 3: 3/3 points - Little bit help from friend
+- [x] Task 4: 6/6 points - Did. Excited to Build Album
+- [x] Task 5: 4/4 points - Funny!! I make mistake on "albums" spelling and wonder for hours why it is not working!!
+- [x] Task 6: 3/3 points - Ohh the Middleware !!! Completed
+- [x] Task 7: 2/2 points - It was like building a web page
 
 Total 24/24
 
