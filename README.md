@@ -1,6 +1,6 @@
 # Exercise diary / Saradh Kafle
 
-#### **Total points: 17/176**  
+#### **Total points: 56/176**  
 
 ------------------
 
