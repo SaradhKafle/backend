@@ -32,12 +32,13 @@ Total 24/24
 
 ### [Exercise set 3](E03/README.md)
 
-- [ ] Task 1: 0/1 points - Comments
-- [ ] Task 2: 0/2 points - Comments
-- [ ] Task 3: 0/5 points - Comments
-- [ ] Task 4: 0/7 points - Comments
+- [x] Task 1: 1/1 points – MongoDB Atlas setup done, connection string working.
+- [x] Task 2: 2/2 points – Database and collections created and tested in Atlas.
+- [x] Task 3: 5/5 points – CLI app working with MongoDB, data stored successfully.
+- [x] Task 4: 7/7 points – Album API refactored with Mongoose, full CRUD tested with Thunder Client.
 
-Total 0/15
+**Total: 15/15 points**
+
 
 ------------------
 
