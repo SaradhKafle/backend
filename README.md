@@ -1,6 +1,6 @@
-# Exercise diary / Firstname Lastname (template)
+# Exercise diary / Saradh Kafle
 
-#### **Total points: 17/176**
+#### **Total points: 17/176**  
 
 ------------------
 
