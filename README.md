@@ -1,6 +1,6 @@
 # Exercise diary / Saradh Kafle
 
-#### **Total points: 56/176**  
+#### **Total points: 76/176**  
 
 ------------------
 
@@ -42,15 +42,16 @@ Total 24/24
 
 ------------------
 
+
 ### [Exercise set 4](E04/README.md)
 
-- [ ] Task 1: 0/3 points - Comments
-- [ ] Task 2: 0/5 points - Comments
-- [ ] Task 3: 0/4 points - Comments
-- [ ] Task 4: 0/4 points - Comments
-- [ ] Task 5: 0/4 points - Comments
+- [x] Task 1: 3/3 points – ESLint successfully configured and tested, project linting works without errors.
+- [x] Task 2: 5/5 points – Comprehensive Mongoose schema validation implemented (required fields, min/max rules, enum validation) and tested with valid and invalid requests.
+- [x] Task 3: 4/4 points – Custom validator added to prevent future release years, validation tested successfully.
+- [x] Task 4: 4/4 points – Virtual property, instance method, and static method implemented and verified with API testing.
+- [x] Task 5: 4/4 points – Async custom validator implemented to prevent duplicate albums, including normalized field and unique index protection.
 
-Total 0/20
+**Total: 20/20 points**
 
 ------------------
 
