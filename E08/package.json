@@ -1,0 +1,23 @@
+{
+  "name": "e08",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "cross-env RUNTIME_ENV=production node app.js",
+    "dev": "cross-env RUNTIME_ENV=development nodemon app.js",
+    "test": "cross-env RUNTIME_ENV=test vitest"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "express-async-errors": "^3.1.1",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "nodemon": "^3.0.0",
+    "supertest": "^7.0.0",
+    "vitest": "^1.0.0"
+  }
+}

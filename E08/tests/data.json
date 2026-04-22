@@ -1,0 +1,7 @@
+[
+  { "title": "Toto IV", "artist": "Toto", "releaseYear": 1982, "genre": "Rock", "label": "Columbia" },
+  { "title": "Aja", "artist": "Steely Dan", "releaseYear": 1977, "genre": "Jazz Rock", "label": "ABC" },
+  { "title": "Thriller", "artist": "Michael Jackson", "releaseYear": 1982, "genre": "Pop", "label": "Epic" },
+  { "title": "Dark Side of the Moon", "artist": "Pink Floyd", "releaseYear": 1973, "genre": "Progressive Rock", "label": "Harvest" },
+  { "title": "Rumours", "artist": "Fleetwood Mac", "releaseYear": 1977, "genre": "Soft Rock", "label": "Warner" }
+]
